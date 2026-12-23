@@ -1,0 +1,22 @@
+============================================================================
+ADVENT OF CODE 2026 - ENTREGA 1/2
+DECLARACIÓN DE AUTORÍA Y USO DE INTELIGENCIA ARTIFICIAL 
+============================================================================ 
+
+Grupo / Integrantes: grupo 1 GIIROB / equipo 2 / Fátima Zahra Ghiouani, Valeria Giménez Ferrando, José Malonda Ferriol
+
+¿SE HA UTILIZADO IA EN ESTA ENTREGA? (Marcar una opción): 
+[ ] NO se ha utilizado ninguna herramienta de IA. 
+[x] SÍ se ha utilizado asistencia por IA. 
+ 
+EN CASO AFIRMATIVO: 
+- Herramienta(s) usada(s): (ej. ChatGPT, GitHub Copilot) 
+	Gemini
+- Uso principal: (ej. solución de errores de sintaxis, dudas de estructuras, 
+  planteamiento de la solución, generación de código...) 
+	Dudas de parámetros para ciertas cabeceras, funcionamiento de la librería string para el manejo de strings más eficiente para manipular bien los inputs del AC, recomendaciones para qué tipo de estructura utilizar para cada día
+ 
+Declaración (marca la casilla)
+[x] Confirmamos que el código compila sin errores y hemos leído y respetamos 
+    las condiciones del Advent of Code que es encuentran en https://adventofcode.com/2026/about 
+
