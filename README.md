@@ -5,7 +5,7 @@ Día 1: tablas hash (1a parte) Day1P1.cpp\
 Día 5: grafos (1a parte) Day5.cpp\
 Día 7: árbol de dependencia (1a parte) Day7P1.cpp\
 
-##Motivaciones personales
+## Motivaciones personales
 
 Día 1: el ejercicio de tablas lo hemos elegido porque era el primero y vimos claramente que se utilizaba tabla hash sin problemas\
 Día 5: el de árboles, probamos varios pero nos quedamos con el que teníamos más claro\
